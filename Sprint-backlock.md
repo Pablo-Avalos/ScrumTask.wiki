@@ -21,8 +21,8 @@
 
 | Tarea                                      | Estado           | Estimación  |
 | ------------------------------------------ |:-----------------:| ----------:|
-| Definir documento de visión y alcance del proyecto. | No realizado      |        hs. |
-| Creación de la wiki del proyecto.          | No realizado      |        hs. |
+| Definir documento de visión y alcance del proyecto. | Empezado      |        hs. |
+| Creación de la wiki del proyecto.          | Empezado      |        hs. |
 | Crear un proyecto.                         | No realizado      |        hs. |
 | Crear un tablero.                          | No realizado      |        hs. |
 | Crear una tarea.                           | No realizado      |        hs. |
