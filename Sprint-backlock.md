@@ -3,12 +3,14 @@
 **Planning**
 
 
-### Que se hizo.
+**Que se hizo.**
 
 * Creación de repositorio.
 * User story mapping.
 * Configuración de ambientes de desarrollo.
 * Definición de roles de cada integrante del proyecto.
+***
+
 
 
 ## **Iteración 1**
