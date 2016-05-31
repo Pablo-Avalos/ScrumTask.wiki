@@ -22,17 +22,17 @@ No hubo.
 
 Tareas para hacer:
 
-| Tarea                                                  | Estado            | Estimación  |
-| ------------------------------------------------------ |:-----------------:| -----------:|
-| Definir documento de visión y alcance del proyecto.    | Empezado          |             |
-| Creación de la wiki del proyecto.                      | Empezado          |             |
-| Crear un proyecto.                                     | No realizado      |             |
-| Crear un tablero.                                      | No realizado      |             |
-| Crear una tarea.                                       | No realizado      |             |
-| Asociar el tablero con el proyecto nuevo.              | No realizado      |             |
-| Asociar la nueva tarea con el tablero.                 | No realizado      |             |
-| Agregar un nuevo integrante al proyecto.               | No realizado      |             |
-| Crear un realease.                                     | No realizado      |             |
+| Tarea                                                  | Estado            | Estimación  | Responsable |
+| ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
+| Definir documento de visión y alcance del proyecto.    | Empezado          |             | Todos       |
+| Creación de la wiki del proyecto.                      | Empezado          |             | Matias Z.   |
+| Crear un proyecto.                                     | No realizado      |             |             |
+| Crear un tablero.                                      | No realizado      |             |             |
+| Crear una tarea.                                       | No realizado      |             |             |
+| Asociar el tablero con el proyecto nuevo.              | No realizado      |             |             |
+| Asociar la nueva tarea con el tablero.                 | No realizado      |             |             |
+| Agregar un nuevo integrante al proyecto.               | No realizado      |             |             |
+| Crear un realease.                                     | No realizado      |             |             |
 
 
 ###**Retrospectiva**
