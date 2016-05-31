@@ -1,10 +1,10 @@
-## **Iteración 0**
+# **Iteración 0**
 
-**Planning**
+###**Planning**
 
 No hubo.
 
-**Retrospectiva**
+###**Retrospectiva**
 
 **Que se hizo:**
 
@@ -16,9 +16,9 @@ No hubo.
 
 
 
-## **Iteración 1**
+# **Iteración 1**
 
-**Planning**
+###**Planning**
 
 Tareas para hacer:
 
@@ -35,7 +35,7 @@ Tareas para hacer:
 | Crear un realease.                                     | No realizado      |             |
 
 
-**Retrospectiva**
+###**Retrospectiva**
 
 **Que se hizo:**
 
