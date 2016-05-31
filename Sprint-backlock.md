@@ -9,7 +9,7 @@
 * User story mapping.
 * Configuración de ambientes de desarrollo.
 * Definición de roles de cada integrante del proyecto.
-***
+
 
 
 
@@ -29,3 +29,12 @@
  5. Asociar la nueva tarea con el tablero. (No realizado)
  6. Agregar un nuevo integrante al proyecto. (No realizado)
  7. Crear un realease. (No realizado)
+
+
+
+***
+
+
+***
+
+***
