@@ -2,6 +2,7 @@
 
 **Planning**
 
+No hubo.
 
 **Que se hizo.**
 
