@@ -4,7 +4,9 @@
 
 No hubo.
 
-**Que se hizo.**
+**Retrospectiva**
+
+**Que se hizo:**
 
 * Creación de repositorio.
 * User story mapping.
@@ -31,3 +33,12 @@ Tareas para hacer:
 | Asociar la nueva tarea con el tablero.                 | No realizado      |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      |             |
 | Crear un realease.                                     | No realizado      |             |
+
+
+**Retrospectiva**
+
+**Que se hizo:**
+
+**Que no se hizo:**
+
+**Por qué no se hizo:**
