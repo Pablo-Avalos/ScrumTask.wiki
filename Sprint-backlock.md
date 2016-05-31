@@ -17,22 +17,12 @@
 
 **Planning**
 
-* Definir documento de visión y alcance del proyecto.
-* Creación de la wiki del proyecto.
-
-* Tareas para hacer.
-
- 1. Crear un proyecto. (No realizado)
- 2. Crear un tablero. (No realizado)
- 3. Crear una tarea. (No realizado)
- 4. Asociar el tablero con el proyecto nuevo. (No realizado)
- 5. Asociar la nueva tarea con el tablero. (No realizado)
- 6. Agregar un nuevo integrante al proyecto. (No realizado)
- 7. Crear un realease. (No realizado)
-
+* Tareas para hacer:
 
 | Tarea                                      | Estado           | Estimación  |
 | ------------------------------------------ |:-----------------:| ----------:|
+| Definir documento de visión y alcance del proyecto. | No realizado      |        hs. |
+| Creación de la wiki del proyecto.          | No realizado      |        hs. |
 | Crear un proyecto.                         | No realizado      |        hs. |
 | Crear un tablero.                          | No realizado      |        hs. |
 | Crear una tarea.                           | No realizado      |        hs. |
