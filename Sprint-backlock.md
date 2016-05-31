@@ -31,8 +31,12 @@
  7. Crear un realease. (No realizado)
 
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Tarea                                      | Estado           | Estimación  |
+| ------------------------------------------ |:-----------------:| ----------:|
+| Crear un proyecto.                         | No realizado      |        hs. |
+| Crear un tablero.                          | No realizado      |        hs. |
+| Crear una tarea.                           | No realizado      |        hs. |
+| Asociar el tablero con el proyecto nuevo.  | No realizado      |        hs. |
+| Asociar la nueva tarea con el tablero.     | No realizado      |        hs. |
+| Agregar un nuevo integrante al proyecto.   | No realizado      |        hs. |
+| Crear un realease.                         | No realizado      |        hs. |
