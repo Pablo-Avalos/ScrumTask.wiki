@@ -1,5 +1,8 @@
 ## Introducción
 
+El presente documento tiene por objeto documentar la visión general del proyecto.
+El objetivo es proveer una visión de alto nivel de los elementos que se abarcarán en el sistema, los que no se incluirán, quienes están involucrados la funcionalidad que abarca el sistema, sus necesidades, los objetivos principales del sistema y las restricciones.
+
 ## Enunciado del problema
 
 ### Nececidad
