@@ -18,7 +18,7 @@ No hubo.
 
 **Planning**
 
-* Tareas para hacer:
+Tareas para hacer:
 
 | Tarea                                      | Estado           | Estimación  |
 | ------------------------------------------ |:-----------------:| ----------:|
