@@ -1,34 +1,34 @@
 **Index**
 
-[1. Introduction](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#introducci%C3%B3n)
+[1. INTRODUCCIÓN](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#introducci%C3%B3n)
 
-[2. Enunciado del problema]([1. Introduction](Introducción))
+[2. ENUNCIADO DEL PROBLEMA]()
 
-  [2.1. Necesidad]([1. Introduction](Introducción))
+  [2.1. Necesidad]()
 
-  [2.2. Problemas y Motivación]([1. Introduction](Introducción))
+  [2.2. Problemas y Motivación]()
 
-[3. Visión]([1. Introduction](Introducción))
+[3. VISIÓN]()
 
-[4. SOLUCIÖN PROPUESTA]([1. Introduction](Introducción))
+[4. SOLUCIÓN PROPUESTA]()
 
-  [4.1. Objetivos]([1. Introduction](Introducción))
+  [4.1. Objetivos]()
 
-  [4.2. Alcance]([1. Introduction](Introducción))
+  [4.2. Alcance]()
 
   [4.3. Stakeholders y Usuarios]()
 
-  [4.3.1. Perfiles de los Stakeholders]([1. Introduction](Introducción))
+  [4.3.1. Perfiles de los Stakeholders]()
 
-  [4.3.2. Perfiles de los Stakeholders]([1. Introdu](Introducción))
+  [4.3.2. Perfiles de los Stakeholders]()
 
-  [4.4. Supuestos y dependencias]([1. Introduction](Introducción))
+  [4.4. Supuestos y dependencias]()
 
-  [4.5. Restricciones de fechas]([1. Introduction](Introducción))
+  [4.5. Restricciones de fechas]()
 
-[5. CRONOGRAMA]([1. Introduction](Introducción))
+[5. CRONOGRAMA]()
 
-[6. RIESGOS]([1. Introduction](Introducción))
+[6. RIESGOS]()
 
 
 
