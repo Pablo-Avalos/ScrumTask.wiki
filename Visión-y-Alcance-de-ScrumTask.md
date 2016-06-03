@@ -1,6 +1,6 @@
 **Index**
 
-[1. Introduction]([1. Introduction](Introducción))
+[1. Introduction]((Introducción))
 
 [2. Enunciado del problema]([1. Introduction](Introducción))
 
