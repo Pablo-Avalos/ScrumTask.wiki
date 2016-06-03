@@ -12,23 +12,23 @@
 
 [4. SOLUCIÓN PROPUESTA](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#soluci%C3%B3n-propuesta)
 
-  [4.1. Objetivos]()
+  [4.1. Objetivos](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#objetivos)
 
-  [4.2. Alcance]()
+  [4.2. Alcance](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#alcance)
 
-  [4.3. Stakeholders y Usuarios]()
+  [4.3. Stakeholders y Usuarios](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#stakeholders-y-usuarios)
 
-  [4.3.1. Perfiles de los Stakeholders]()
+  [4.3.1. Perfiles de los Stakeholders](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#perfiles-de-los-stakeholders)
 
-  [4.3.2. Perfiles de los Stakeholders]()
+  [4.3.2. Perfiles de los Stakeholders](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#perfiles-de-los-stakeholders)
 
-  [4.4. Supuestos y dependencias]()
+  [4.4. Supuestos y dependencias](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#supuestos-y-dependencias)
 
-  [4.5. Restricciones de fechas]()
+  [4.5. Restricciones de fechas](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#restricciones-de-fechas)
 
-[5. CRONOGRAMA]()
+[5. CRONOGRAMA](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#cronograma)
 
-[6. RIESGOS]()
+[6. RIESGOS](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#riesgos)
 
 
 
