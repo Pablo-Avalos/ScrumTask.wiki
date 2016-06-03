@@ -1,6 +1,6 @@
 **Index**
 
-[1. Introduction]((Introducción))
+[1. Introduction](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#introducci%C3%B3n)
 
 [2. Enunciado del problema]([1. Introduction](Introducción))
 
