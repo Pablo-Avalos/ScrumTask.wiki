@@ -2,15 +2,15 @@
 
 [1. INTRODUCCIÓN](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#introducci%C3%B3n)
 
-[2. ENUNCIADO DEL PROBLEMA]()
+[2. ENUNCIADO DEL PROBLEMA](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#enunciado-del-problema)
 
-  [2.1. Necesidad]()
+  [2.1. Necesidad](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#necesidad)
 
-  [2.2. Problemas y Motivación]()
+  [2.2. Problemas y Motivación](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#problemas-y-motivaci%C3%B3n)
 
-[3. VISIÓN]()
+[3. VISIÓN](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#visi%C3%B3n)
 
-[4. SOLUCIÓN PROPUESTA]()
+[4. SOLUCIÓN PROPUESTA](https://github.com/Pablo-Avalos/ScrumTask/wiki/Visi%C3%B3n-y-Alcance-de-ScrumTask#soluci%C3%B3n-propuesta)
 
   [4.1. Objetivos]()
 
