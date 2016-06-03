@@ -19,7 +19,7 @@ No hubo.
 
 Tareas para hacer:
 
-| Tarea                                                  | Estado            | Estimación (Stoy Points)  | Responsable |
+| Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Definir documento de visión y alcance del proyecto.    | Empezado          | 2           | Todos       |
 | Creación de la wiki del proyecto.                      | Empezado          | 2           | Matias Z.   |
@@ -31,7 +31,7 @@ Tareas para hacer:
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
 | Crear un realease.                                     | No realizado      | 3           |             |
-
+| Plantear dos casos de uso                              | No realizado      | 3           |             |
 
 ###**Retrospectiva**
 
