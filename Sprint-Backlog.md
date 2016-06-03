@@ -10,10 +10,7 @@ No hubo.
 
 * Creación de repositorio.
 * User story mapping.
-* Configuración de ambientes de desarrollo.
 * Definición de roles de cada integrante del proyecto.
-
-
 
 
 # **Iteración 1**
@@ -22,17 +19,18 @@ No hubo.
 
 Tareas para hacer:
 
-| Tarea                                                  | Estado            | Estimación  | Responsable |
+| Tarea                                                  | Estado            | Estimación (Stoy Points)  | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir documento de visión y alcance del proyecto.    | Empezado          |             | Todos       |
-| Creación de la wiki del proyecto.                      | Empezado          |             | Matias Z.   |
-| Crear un proyecto.                                     | No realizado      |             |             |
-| Crear un tablero.                                      | No realizado      |             |             |
-| Crear una tarea.                                       | No realizado      |             |             |
-| Asociar el tablero con el proyecto nuevo.              | No realizado      |             |             |
-| Asociar la nueva tarea con el tablero.                 | No realizado      |             |             |
-| Agregar un nuevo integrante al proyecto.               | No realizado      |             |             |
-| Crear un realease.                                     | No realizado      |             |             |
+| Definir documento de visión y alcance del proyecto.    | Empezado          | 2           | Todos       |
+| Creación de la wiki del proyecto.                      | Empezado          | 2           | Matias Z.   |
+| Instalación de ambientes de desarrollo                 | Empezado          | 3           | Todos       |
+| Crear un proyecto.                                     | No realizado      | 2           |             |
+| Crear un tablero.                                      | No realizado      | 2           |             |
+| Crear una tarea.                                       | No realizado      | 2           |             |
+| Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
+| Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
+| Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
+| Crear un realease.                                     | No realizado      | 3           |             |
 
 
 ###**Retrospectiva**
