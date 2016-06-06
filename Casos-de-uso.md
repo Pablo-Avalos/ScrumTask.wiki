@@ -14,7 +14,7 @@ Un usuario del sistema con una sesión abierta en el mismo desea crear un proyec
 
 **Actores**
 
-Usuario autenticado (ACT-02).
+Usuario autenticado.
 
 **Secuencia de interacciones entre los actores y el sistema**
 
