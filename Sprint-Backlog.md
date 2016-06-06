@@ -24,9 +24,9 @@ Tareas para hacer:
 | Definir documento de visión y alcance del proyecto.    | Empezado          | 2           | Todos       |
 | Creación de la wiki del proyecto.                      | Empezado          | 2           | Matias Z.   |
 | Instalación de ambientes de desarrollo                 | Empezado          | 3           | Todos       |
-| Crear un proyecto.                                     | No realizado      | 2           |             |
-| Crear un tablero.                                      | No realizado      | 2           |             |
-| Crear una tarea.                                       | No realizado      | 2           |             |
+| Crear un proyecto.                                     | En Curso          | 2           |             |
+| Crear un tablero.                                      | En Curso          | 2           |             |
+| Crear una tarea.                                       | En Curso          | 2           |             |
 | Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
