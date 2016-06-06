@@ -3,6 +3,9 @@
 [CU-02 - Actualizar una tarea](https://github.com/Pablo-Avalos/ScrumTask/wiki/Casos-de-uso#caso-de-uso-cu-02-actualizar-una-tarea)
 
 
+***
+
+
 ### Caso de uso: CU-01 Creación de un proyecto nuevo
 
 **Descripción del escenario**
@@ -41,6 +44,7 @@ Usuario autenticado (ACT-02).
 | **Condiciones finales**       | El usuario consigue crear un proyecto nuevo para poder gestionarlo.      |
 
 
+***
 
 
 ### Caso de uso: CU-02 Actualizar una tarea
@@ -82,3 +86,6 @@ Usuario autenticado, con privilegios para realizar modificaciones a tareas.  (Sc
 | **Objetivo**                 | Actualizar una tarea.          |
 | **Condidiciones iniciales**   | El usuario debe estar en un proyecto con al menos una tarea previamente creada.|
 | **Condiciones finales**       | El usuario consigue actualizar una tarea con nueva información.|
+
+
+***
