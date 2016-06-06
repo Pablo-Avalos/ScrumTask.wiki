@@ -1,4 +1,4 @@
-[CU-01 - Crear un proyecto.](https://github.com/Pablo-Avalos/ScrumTask/wiki/Casos-de-uso#caso-de-uso-cu-01-crer-un-proyecto)
+[CU-01 - Crear un proyecto.](https://github.com/Pablo-Avalos/ScrumTask/wiki/Casos-de-uso#caso-de-uso-cu-01-crear-un-proyecto)
 
 [CU-02 - Actualizar una tarea.](https://github.com/Pablo-Avalos/ScrumTask/wiki/Casos-de-uso#caso-de-uso-cu-02-actualizar-una-tarea)
 
