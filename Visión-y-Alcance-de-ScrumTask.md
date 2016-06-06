@@ -20,15 +20,14 @@ La herramienta a desarrollar permitirá gestionar las diferentes partes y activi
 
 La herramienta a desarrollar abarcará las siguientes áreas:
 
-● Gestión de proyectos
-● Gestión de las diferentes reuniones (Sprint planning meeting, Daily Scrum, Sprint retrospective, etc.)
-● Gestión de Product Backlog
-● Gestión de Sprint backlog
+* Gestión de proyectos
+* Gestión de las diferentes reuniones (Sprint planning meeting, Daily Scrum, Sprint retrospective, etc.)
+* Gestión de Product Backlog
+* Gestión de Sprint backlog
 
 La herramienta a desarrollar no incluirá:
 
-● Estimación de User Stories (sin embargo se podrán plasmar los datos que se
-hayan sacado utilizando otras herramientas especializadas)
+* Estimación de User Stories (sin embargo se podrán plasmar los datos que se hayan sacado utilizando otras herramientas especializadas)
 
 ## **Stakeholders y Usuarios**
 
@@ -38,14 +37,14 @@ Grandes o pequeñas empresas que deseen adoptar Scrum como metodología de desar
 
 Perfiles de los Usuarios del Sistema
 
-● Scrum Master
-● Product Owner
-● Development Team
+* Scrum Master
+* Product Owner
+* Development Team
 
 **Supuestos y Dependencias**
 
-● Los usuarios deberán tener conexión a internet
-● Los usuarios deberán conocer con profundidad la metodología Scrum
+* Los usuarios deberán tener conexión a internet
+* Los usuarios deberán conocer con profundidad la metodología Scrum
 
 **Restricciones de fechas**
 
