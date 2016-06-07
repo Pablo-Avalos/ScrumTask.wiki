@@ -24,9 +24,9 @@ Tareas para hacer:
 | Definir documento de visión y alcance del proyecto.    | Empezado          | 2           | Todos       |
 | Creación de la wiki del proyecto.                      | Empezado          | 2           | Matias Z.   |
 | Instalación de ambientes de desarrollo                 | Empezado          | 3           | Todos       |
-| Crear un proyecto.                                     | En Curso          | 2           | meportillo  |
-| Crear un tablero.                                      | En Curso          | 2           | meportillo  |
-| Crear una tarea.                                       | En Curso          | 2           | meportillo  |
+| Crear un proyecto.                                     | Realizado         | 2           | meportillo  |
+| Crear un tablero.                                      | Realizado         | 2           | meportillo  |
+| Crear una tarea.                                       | Realizado         | 2           | meportillo  |
 | Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
