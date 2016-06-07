@@ -1,16 +1,20 @@
-**Versión de Java**
+**Java**
 
-* 1.7.0_80
+* Versión: 1.7.0_80
 
 **Lenguaje**
 
 * Scala
 
+* Versión: 2.10.2
+
 
 
 **Framework**
 
-* Play
+* Play 
+
+* Versión: 2.2.6
 
 
 
