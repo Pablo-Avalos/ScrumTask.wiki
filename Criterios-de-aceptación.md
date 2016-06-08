@@ -1,1 +1,1 @@
-[Criterios de aceptación](https://drive.google.com/open?id=0B9Vdzb1A3yY0OGV0WU5nUVlGaEpQc3ZSUWhiZXNRMGdGNlBn)
+[Criterios de aceptación](https://docs.google.com/spreadsheets/d/1BmIpEBN7onRuPqv2_gCs8ZB_DpHvTduu1Y-5ILoX3sE/edit#gid=86643498)
