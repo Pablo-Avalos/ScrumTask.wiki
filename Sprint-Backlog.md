@@ -27,7 +27,6 @@ Tareas para hacer:
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Definir documento de visión y alcance del proyecto.    | Realizado          | 2           | Todos       |
 | Creación de la wiki del proyecto.                      | Realizado          | 2           | Matias Z.   |
-| Creación de dos casos de uso.                          | Realizado          | 2           | Matias Z.   |
 | Instalación de ambientes de desarrollo                 | Realizado          | 3           | Todos       |
 | Crear un proyecto.                                     | Realizado         | 2           | meportillo  |
 | Crear un tablero.                                      | Realizado         | 2           | meportillo  |
@@ -36,7 +35,7 @@ Tareas para hacer:
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
 | Crear un realease.                                     | No realizado      | 3           |             |
-| Plantear dos casos de uso                              | No realizado      | 3           |             |
+| Plantear dos casos de uso                              | Realizado      | 3           |   Matias Z.          |
 
 ###**Retrospectiva**
 
