@@ -21,6 +21,7 @@
 **IDE**
 
 * Eclipse
+* ScalaIDE 4.4.1
 
 
 
