@@ -6,7 +6,7 @@
 
 * Scala
 
-* Versión: 2.10.2
+* Versión: 2.10.6
 
 
 
@@ -21,6 +21,7 @@
 **IDE**
 
 * Eclipse
+
 
 
 
