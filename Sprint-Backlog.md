@@ -1,3 +1,7 @@
+0. [Iteración 0](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-0)
+1. [Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
+
+
 # **Iteración 0**
 
 ###**Planning**
@@ -21,9 +25,10 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir documento de visión y alcance del proyecto.    | Empezado          | 2           | Todos       |
-| Creación de la wiki del proyecto.                      | Empezado          | 2           | Matias Z.   |
-| Instalación de ambientes de desarrollo                 | Empezado          | 3           | Todos       |
+| Definir documento de visión y alcance del proyecto.    | Realizado          | 2           | Todos       |
+| Creación de la wiki del proyecto.                      | Realizado          | 2           | Matias Z.   |
+| Creación de dos casos de uso.                          | Realizado          | 2           | Matias Z.   |
+| Instalación de ambientes de desarrollo                 | Realizado          | 3           | Todos       |
 | Crear un proyecto.                                     | Realizado         | 2           | meportillo  |
 | Crear un tablero.                                      | Realizado         | 2           | meportillo  |
 | Crear una tarea.                                       | Realizado         | 2           | meportillo  |
@@ -35,8 +40,10 @@ Tareas para hacer:
 
 ###**Retrospectiva**
 
-**Que se hizo:**
+* Puntos realizados en la iteración: 15
 
-**Que no se hizo:**
+**Problemas surgidos.**
 
-**Por qué no se hizo:**
+* Problemas para instalar el ambiente de desarrolo.
+* Problemas con git.
+* Mucho tiempo invertido para entender la herramienta cucumber.
