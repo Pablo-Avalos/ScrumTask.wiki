@@ -56,7 +56,7 @@ Planning
 Tareas para hacer:
 
 
-| Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
+| Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Asociar el tablero con el proyecto nuevo               |                   | 2           |             |
 | Asociar la nueva tarea con el tablero                  |                   | 2           |             | Pablo Avalos
