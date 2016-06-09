@@ -1,6 +1,6 @@
-0. [Iteración 0](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-0)
-1. [Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
-2. [Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
+[Iteración 0](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-0)
+[Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
+[Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
 
 # **Iteración 0**
 
