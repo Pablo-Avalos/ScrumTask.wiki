@@ -34,7 +34,7 @@ Tareas para hacer:
 | Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
-| Crear un realease.                                     | No realizado      | 3           |             |
+| Crear un release.                                     | No realizado      | 3           |             |
 | Plantear dos casos de uso                              | Realizado      | 3           |   Matias Z.          |
 
 ###**Retrospectiva**
@@ -50,9 +50,21 @@ Tareas para hacer:
 
 # **Iteración 2**
 
+
+Planning
+
+Tareas para hacer:
+
+
 | Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
-| Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
-| Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
-| Crear un realease.                                     | No realizado      | 3           |             |
+| Asociar el tablero con el proyecto nuevo               |                   | 2           |             |
+| Asociar la nueva tarea con el tablero                  |                   | 2           |             |
+| Agregar un nuevo integrante al proyecto                |                   | 2           |             |
+| Crear un release                                       |                   | 2           |             |
+| Modificar una tarea                                    |                   | 5           |             |
+| Eliminar una tarea                                     |                   | 2           |             |
+| Definir una reunión                                    |                   | 5           |             |
+| Definir detalles                                       |                   | 5           |             |
+| Agregar los temas tratados                             |                   | 5           |             |
+| Poner el Estado de una tarea                           |                   | 5           |             |
