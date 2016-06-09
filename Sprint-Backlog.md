@@ -59,7 +59,7 @@ Tareas para hacer:
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Asociar el tablero con el proyecto nuevo               |                   | 2           |             |
-| Asociar la nueva tarea con el tablero                  |                   | 2           |             | Pablo A.
+| Asociar la nueva tarea con el tablero                  |                   | 2           |Pablo Avalos |
 | Agregar un nuevo integrante al proyecto                |                   | 2           |             |
 | Crear un release                                       |                   | 2           |             |
 | Modificar una tarea                                    |                   | 5           |             |
