@@ -43,6 +43,6 @@ Tareas para hacer:
 
 **Problemas surgidos.**
 
-* Problemas para instalar el ambiente de desarrolo.
+* Problemas para instalar el ambiente de desarrollo.
 * Problemas con git.
 * Mucho tiempo invertido para entender la herramienta cucumber.
