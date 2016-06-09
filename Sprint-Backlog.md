@@ -51,7 +51,7 @@ Tareas para hacer:
 # **Iteración 2**
 
 
-Planning
+###**Planning**
 
 Tareas para hacer:
 
