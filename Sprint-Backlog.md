@@ -46,3 +46,13 @@ Tareas para hacer:
 * Problemas para instalar el ambiente de desarrollo.
 * Problemas con git.
 * Mucho tiempo invertido para entender la herramienta cucumber.
+
+
+# **Iteración 2**
+
+| Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
+| ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
+| Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
+| Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
+| Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
+| Crear un realease.                                     | No realizado      | 3           |             |
