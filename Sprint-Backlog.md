@@ -1,6 +1,6 @@
 0. [Iteración 0](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-0)
 1. [Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
-
+2. [Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
 
 # **Iteración 0**
 
@@ -59,7 +59,7 @@ Tareas para hacer:
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Asociar el tablero con el proyecto nuevo               |                   | 2           |             |
-| Asociar la nueva tarea con el tablero                  |                   | 2           |             | Pablo Avalos
+| Asociar la nueva tarea con el tablero                  |                   | 2           |             | Pablo A.
 | Agregar un nuevo integrante al proyecto                |                   | 2           |             |
 | Crear un release                                       |                   | 2           |             |
 | Modificar una tarea                                    |                   | 5           |             |
