@@ -25,17 +25,17 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points)  | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir documento de visión y alcance del proyecto.    | Realizado          | 2           | Todos       |
-| Creación de la wiki del proyecto.                      | Realizado          | 2           | Matias Z.   |
-| Instalación de ambientes de desarrollo                 | Realizado          | 3           | Todos       |
-| Crear un proyecto.                                     | Realizado         | 2           | meportillo  |
-| Crear un tablero.                                      | Realizado         | 2           | meportillo  |
-| Crear una tarea.                                       | Realizado         | 2           | meportillo  |
+| Definir documento de visión y alcance del proyecto.    | Realizado         | 2           | Todos       |
+| Creación de la wiki del proyecto.                      | Realizado         | 2           | Zacarias    |
+| Instalación de ambientes de desarrollo                 | Realizado         | 3           | Todos       |
+| Crear un proyecto.                                     | Realizado         | 2           | Portillo    |
+| Crear un tablero.                                      | Realizado         | 2           | Portillo    |
+| Crear una tarea.                                       | Realizado         | 2           | Portillo    |
 | Asociar el tablero con el proyecto nuevo.              | No realizado      | 2           |             |
 | Asociar la nueva tarea con el tablero.                 | No realizado      | 2           |             |
 | Agregar un nuevo integrante al proyecto.               | No realizado      | 2           |             |
-| Crear un release.                                     | No realizado      | 3           |             |
-| Plantear dos casos de uso                              | Realizado      | 3           |   Matias Z.          |
+| Crear un release.                                      | No realizado      | 3           |             |
+| Plantear dos casos de uso                              | Realizado         | 3           | Zacarias    |
 
 ###**Retrospectiva**
 
