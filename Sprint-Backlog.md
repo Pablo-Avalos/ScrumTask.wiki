@@ -64,7 +64,8 @@ Tareas para hacer:
 | Crear un release                                       | En proceso        | 2           |Pablo Avalos |
 | Modificar una tarea                                    |                   | 5           |             |
 | Eliminar una tarea                                     |                   | 2           |             |
-| Definir una reunión                                    |                   | 5           |             |
-| Definir detalles de reunión                            |                   | 5           |             |
-| Agregar los temas tratados en reunión                  |                   | 5           |             |
-| Poner el Estado de una tarea                           |                   | 5           |             |
+| Definir una reunión                                    |                   | 1           |             |
+| Definir detalles de reunión                            |                   | 1           |             |
+| Agregar los temas tratados en reunión                  |                   | 1           |             |
+| Poner el Estado de una tarea                           |                   | 1           |             |
+| Diseño de la UI                                        | En proceso        | 4           | Portillo    |                           
