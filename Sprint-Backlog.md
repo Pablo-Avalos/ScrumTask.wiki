@@ -65,6 +65,6 @@ Tareas para hacer:
 | Modificar una tarea                                    |                   | 5           |             |
 | Eliminar una tarea                                     |                   | 2           |             |
 | Definir una reunión                                    |                   | 5           |             |
-| Definir detalles                                       |                   | 5           |             |
-| Agregar los temas tratados                             |                   | 5           |             |
+| Definir detalles de reunión                            |                   | 5           |             |
+| Agregar los temas tratados en reunión                  |                   | 5           |             |
 | Poner el Estado de una tarea                           |                   | 5           |             |
