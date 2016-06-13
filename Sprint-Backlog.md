@@ -68,4 +68,13 @@ Tareas para hacer:
 | Definir detalles de reunión                            | NO realizado      | 3           |Zacarias     |
 | Agregar los temas tratados en reunión                  | NO realizado      | 3           |Zacarias     |
 | Poner el Estado de una tarea                           | Realizado         | 3           |Monsalvo     |
-| Diseño de la UI                                        | Realizado (Falta la validación del product owner)        | 4           |Portillo     |                           
+| Diseño de la UI                                        | Realizado (Falta la validación del product owner)        | 4           |Portillo     |                 
+
+
+## **Retrospectiva**
+
+Puntos realizados en la iteración: 
+
+# *** **Problemas surgidos:
+
+1. Hubo problemas con el manejo de las fechas      
