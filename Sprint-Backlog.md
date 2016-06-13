@@ -75,6 +75,6 @@ Tareas para hacer:
 
 Puntos realizados en la iteración: 
 
-# *** **Problemas surgidos:
+**Problemas surgidos:**
 
 1. Hubo problemas con el manejo de las fechas      
