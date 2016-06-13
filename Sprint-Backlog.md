@@ -63,9 +63,9 @@ Tareas para hacer:
 | Agregar un nuevo integrante al proyecto                | En proceso        | 2           |Pablo Avalos |
 | Crear un release                                       | En proceso        | 2           |Pablo Avalos |
 | Modificar una tarea                                    |                   | 5           |Pablo Avalos |
-| Eliminar una tarea                                     |                   | 2           |Zacarias     |
+| Eliminar una tarea                                     | Realizado         | 2           |Zacarias     |
 | Definir una reunión                                    |                   | 3           |Zacarias     |
 | Definir detalles de reunión                            |                   | 3           |Zacarias     |
 | Agregar los temas tratados en reunión                  |                   | 3           |Zacarias     |
 | Poner el Estado de una tarea                           |                   | 3           |Monsalvo     |
-| Diseño de la UI                                        | En proceso        | 4           |Portillo     |                           
+| Diseño de la UI                                        | Realizado (Falta la validacion del product owner)        | 4           |Portillo     |                           
