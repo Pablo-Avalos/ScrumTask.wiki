@@ -77,4 +77,4 @@ Puntos realizados en la iteración:
 
 **Problemas surgidos:**
 
-1. Hubo problemas con el manejo de las fechas      
+1. Hubo problemas con el manejo de las fechas     
