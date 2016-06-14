@@ -93,6 +93,4 @@ Tareas para hacer:
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Definir una reunión                                    |                   | 3           |Zacarias     |
 | Definir detalles de reunión                            |                   | 3           |Zacarias     |
-| Agregar los temas tratados en reunión                  |                   | 3           |Zacarias     |
-| Poner el Estado de una tarea                           |                   | 3           |Monsalvo     |
-              
+| Agregar los temas tratados en reunión                  |                   | 3           |Zacarias     |              
