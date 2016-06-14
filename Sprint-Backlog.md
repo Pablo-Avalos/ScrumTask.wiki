@@ -60,9 +60,9 @@ Tareas para hacer:
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Asociar el tablero con el proyecto nuevo               | Realizado         | 2           |Pablo Avalos |
 | Asociar la nueva tarea con el tablero                  | Realizado         | 2           |Pablo Avalos |
-| Agregar un nuevo integrante al proyecto                | En proceso        | 2           |Pablo Avalos |
-| Crear un release                                       | En proceso        | 2           |Pablo Avalos |
-| Modificar una tarea                                    | En proceso        | 5           |Pablo Avalos |
+| Agregar un nuevo integrante al proyecto                | Realizado         | 2           |Pablo Avalos |
+| Crear un release                                       | Realizado         | 2           |Pablo Avalos |
+| Modificar una tarea                                    | Realizado         | 5           |Pablo Avalos |
 | Eliminar una tarea                                     | Realizado         | 2           |Zacarias     |
 | Definir una reunión                                    | NO realizado      | 3           |Zacarias     |
 | Definir detalles de reunión                            | NO realizado      | 3           |Zacarias     |
