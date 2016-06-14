@@ -91,8 +91,8 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir una reunión                                    | NO realizado      | 3           |Zacarias     |
-| Definir detalles de reunión                            | NO realizado      | 3           |Zacarias     |
-| Agregar los temas tratados en reunión                  | NO realizado      | 3           |Zacarias     |
-| Poner el Estado de una tarea                           | Realizado         | 3           |Monsalvo     |
-|Portillo     |                 
+| Definir una reunión                                    |                   | 3           |Zacarias     |
+| Definir detalles de reunión                            |                   | 3           |Zacarias     |
+| Agregar los temas tratados en reunión                  |                   | 3           |Zacarias     |
+| Poner el Estado de una tarea                           |                   | 3           |Monsalvo     |
+              
