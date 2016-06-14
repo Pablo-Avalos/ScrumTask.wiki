@@ -73,7 +73,7 @@ Tareas para hacer:
 
 ## **Retrospectiva**
 
-Puntos realizados en la iteración: 
+Puntos realizados en la iteración: 22
 
 **Problemas surgidos:**
 
