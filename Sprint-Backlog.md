@@ -1,6 +1,7 @@
 * [Iteración 0](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-0)
 * [Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
 * [Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
+* [Iteración 3](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-3)
 
 # **Iteración 0**
 
@@ -78,3 +79,20 @@ Puntos realizados en la iteración: 22
 **Problemas surgidos:**
 
 1. Hubo problemas con el manejo de las fechas     
+
+
+# **Iteración 3**
+
+
+###**Planning**
+
+Tareas para hacer:
+
+
+| Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
+| ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
+| Definir una reunión                                    | NO realizado      | 3           |Zacarias     |
+| Definir detalles de reunión                            | NO realizado      | 3           |Zacarias     |
+| Agregar los temas tratados en reunión                  | NO realizado      | 3           |Zacarias     |
+| Poner el Estado de una tarea                           | Realizado         | 3           |Monsalvo     |
+|Portillo     |                 
