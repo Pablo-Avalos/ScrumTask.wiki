@@ -91,6 +91,6 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir una reunión                                    |                   | 3           |Garcia       |
-| Definir detalles de reunión                            |                   | 3           |Garcia       |
-| Agregar los temas tratados en reunión                  |                   | 3           |Garcia       |              
+| Definir una reunión                                    |                   | 3           |             |
+| Definir detalles de reunión                            |                   | 3           |             |
+| Agregar los temas tratados en reunión                  |                   | 3           |             |              
