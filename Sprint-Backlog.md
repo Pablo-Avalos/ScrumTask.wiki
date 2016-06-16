@@ -91,6 +91,15 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Definir una reunión                                    |                   | 3           |             |
-| Definir detalles de reunión                            |                   | 3           |             |
-| Agregar los temas tratados en reunión                  |                   | 3           |             |              
+| Definir una reunión                                    | En proceso        | 5           | Garcia      |
+| Definir detalles de reunión                            | En proceso        | 5           | Garcia      |
+| Agregar los temas tratados en reunión                  | En proceso        | 5           | Garcia      |          
+| Agregar botón para crear una reunión (UI)              |                   | 5           |             |
+| Agregar botón para eliminar una tarea (UI)             |                   | 5           |             |
+| Agregar botón para eliminar una reunión (UI)           |                   | 5           |             |
+| Agregar botón para editar una tarea (UI)               |                   | 8           |             |
+| Agregar un usuario desde la UI                         |                   | 8           |             |
+| Eliminar un usuario desde la UI                        |                   | 8           |             |
+| Editar una reunión desde la UI                         |                   | 13          |             |
+| Eliminar una reunión desde la UI                       |                   | 13          |             |
+| Agregar una reunión desde la UI                        |                   | 8           |             |
