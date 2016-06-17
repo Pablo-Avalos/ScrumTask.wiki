@@ -100,6 +100,3 @@ Tareas para hacer:
 | Agregar botón para editar una tarea (UI)               |                   | 8           |             |
 | Agregar un usuario desde la UI                         |                   | 8           |             |
 | Eliminar un usuario desde la UI                        |                   | 8           |             |
-| Editar una reunión desde la UI                         |                   | 13          |             |
-| Eliminar una reunión desde la UI                       |                   | 13          |             |
-| Agregar una reunión desde la UI                        |                   | 8           |             |
