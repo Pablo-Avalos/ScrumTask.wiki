@@ -95,7 +95,7 @@ Tareas para hacer:
 | Definir detalles de reunión                            | En proceso        | 5           | Garcia      |
 | Agregar los temas tratados en reunión                  | En proceso        | 5           | Garcia      |          
 | Agregar botón para crear una reunión (UI)              |                   | 5           |             |
-| Agregar botón para eliminar una tarea (UI)             |                   | 5           |             |
+| Agregar botón para eliminar una tarea (UI)             |                   | 5           | Monsalvo    |
 | Agregar botón para eliminar una reunión (UI)           |                   | 5           |             |
 | Agregar botón para editar una tarea (UI)               |                   | 8           |             |
 | Agregar un usuario desde la UI                         |                   | 8           |             |
