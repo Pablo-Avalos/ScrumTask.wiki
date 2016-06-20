@@ -98,5 +98,5 @@ Tareas para hacer:
 | Agregar botón para eliminar una tarea (UI)             |                   | 5           | Monsalvo    |
 | Agregar botón para eliminar una reunión (UI)           |                   | 5           |             |
 | Agregar botón para editar una tarea (UI)               |                   | 8           |             |
-| Agregar un usuario desde la UI                         |                   | 8           |             |
+| Agregar una tarea desde la UI                          | Realizada         | 8           | Portillo    |
 | Eliminar un usuario desde la UI                        |                   | 8           |             |
