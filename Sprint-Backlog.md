@@ -99,4 +99,4 @@ Tareas para hacer:
 | Agregar botón para eliminar una reunión (UI)           |                   | 5           |             |
 | Agregar botón para editar una tarea (UI)               |                   | 8           |             |
 | Agregar una tarea desde la UI                          | Realizado         | 8           | Portillo    |
-| Eliminar un usuario desde la UI                        |                   | 8           |             |
+| Agregar/Eliminar un usuario desde la UI                        |      En proceso             | 8           |             Zacarias|
