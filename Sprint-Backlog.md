@@ -95,8 +95,17 @@ Tareas para hacer:
 | Definir detalles de reunión                            | Realizado         | 5           | Garcia      |
 | Agregar los temas tratados en reunión                  | Realizado         | 5           | Garcia      |          
 | Agregar botón para crear una reunión (UI)              | En proceso        | 5           | Avalos      |
-| Agregar botón para eliminar una tarea (UI)             | En proceso        | 5           | Monsalvo    |
-| Agregar botón para eliminar una reunión (UI)           |                   | 5           |             |
-| Agregar botón para editar una tarea (UI)               |                   | 8           |             |
+| Agregar botón para eliminar una tarea (UI)             | NO realizado      | 5           | Monsalvo    |
+| Agregar botón para eliminar una reunión (UI)           | No realizado      | 5           |             |
+| Agregar botón para editar una tarea (UI)               | NO realizado      | 8           |             |
 | Agregar una tarea desde la UI                          | Realizado         | 8           | Portillo    |
-| Agregar/Eliminar un usuario desde la UI                        |      En proceso             | 8           |             Zacarias|
+| Agregar/Eliminar un usuario desde la UI                | Realizado         | 8           | Zacarias    |
+
+
+## **Retrospectiva**
+
+Puntos realizados en la iteración: 31 (sin tener en cuenta lo de Avalos)
+
+**Problemas surgidos:**
+
+1. Hubo problemas con el uso de jQuery 
