@@ -94,7 +94,7 @@ Tareas para hacer:
 | Definir una reunión                                    | Realizado         | 5           | Garcia      |
 | Definir detalles de reunión                            | Realizado         | 5           | Garcia      |
 | Agregar los temas tratados en reunión                  | Realizado         | 5           | Garcia      |          
-| Agregar botón para crear una reunión (UI)              | En proceso        | 5           | Avalos      |
+| Agregar botón para crear una reunión (UI)              | NO realizado      | 5           | Avalos      |
 | Agregar botón para eliminar una tarea (UI)             | NO realizado      | 5           | Monsalvo    |
 | Agregar botón para eliminar una reunión (UI)           | No realizado      | 5           |             |
 | Agregar botón para editar una tarea (UI)               | NO realizado      | 8           |             |
@@ -104,7 +104,7 @@ Tareas para hacer:
 
 ## **Retrospectiva**
 
-Puntos realizados en la iteración: 31 (sin tener en cuenta lo de Avalos)
+Puntos realizados en la iteración: 31
 
 **Problemas surgidos:**
 
