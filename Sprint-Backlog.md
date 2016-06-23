@@ -112,7 +112,7 @@ Puntos realizados en la iteración: 31
 1. Hubo problemas con el uso de jQuery 
 
 
-# **Iteración 3**
+# **Iteración 4**
 
 
 ###**Planning**
