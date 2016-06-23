@@ -128,3 +128,4 @@ Tareas para hacer:
 | Agregar botón para eliminar una reunión (UI)           |                   | 3           |             |
 | Agregar botón para editar una reunión (UI)             |                   | 4           |             |
 | Agregar un usuario desde la UI                         |                   | 8           |             |
+| Hacer una DEMO básica de la UI                         |                   | 3           | Monsalvo    |
