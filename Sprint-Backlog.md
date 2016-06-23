@@ -2,6 +2,7 @@
 * [Iteración 1](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-1)
 * [Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
 * [Iteración 3](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-3)
+* [Iteración 4](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-4)
 
 # **Iteración 0**
 
@@ -109,3 +110,21 @@ Puntos realizados en la iteración: 31
 **Problemas surgidos:**
 
 1. Hubo problemas con el uso de jQuery 
+
+
+# **Iteración 3**
+
+
+###**Planning**
+
+Tareas para hacer:
+
+
+| Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
+| ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
+| Agregar botón para crear Proyecto desde la UI          |                   | 5           |             |
+| Agregar botón para eliminar Proyecto desde la UI       |                   | 5           |             |
+| Agregar botón para crear una reunión (UI)              |                   | 3           |             |
+| Agregar botón para eliminar una reunión (UI)           |                   | 3           |             |
+| Agregar botón para editar una reunión (UI)             |                   | 4           |             |
+| Agregar un usuario desde la UI                         |                   | 8           |             |
