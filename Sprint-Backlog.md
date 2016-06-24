@@ -100,12 +100,12 @@ Tareas para hacer:
 | Agregar botón para eliminar una reunión (UI)           | No realizado      | 5           |             |
 | Agregar botón para editar una tarea (UI)               | NO realizado      | 8           |             |
 | Agregar una tarea desde la UI                          | Realizado         | 8           | Portillo    |
-| Agregar/Eliminar un usuario desde la UI                | Realizado         | 8           | Zacarias    |
-
+| Eliminar un usuario desde la UI                        | Realizado         | 4           | Zacarias    |
+| Agregar un usuario desde la UI                         | No realizado      | 4           | Zacarias    |
 
 ## **Retrospectiva**
 
-Puntos realizados en la iteración: 31
+Puntos realizados en la iteración: 27
 
 **Problemas surgidos:**
 
@@ -127,5 +127,6 @@ Tareas para hacer:
 | Agregar botón para crear una reunión (UI)              |                   | 3           |             |
 | Agregar botón para eliminar una reunión (UI)           |                   | 3           |             |
 | Agregar botón para editar una reunión (UI)             |                   | 4           |             |
-| Agregar un usuario desde la UI                         |                   | 8           |             |
+| Agregar botón para eliminar una tarea (UI)             |                   | 5           |             |
+| Agregar un usuario desde la UI                         |                   | 4           |             |
 | Hacer una DEMO de las User Stories hechas hasta el momento       |                   | 3           | Monsalvo    |
