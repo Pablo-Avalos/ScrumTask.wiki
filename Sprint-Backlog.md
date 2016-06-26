@@ -127,6 +127,6 @@ Tareas para hacer:
 | Agregar botón para crear una reunión (UI)              |                   | 3           |             |
 | Agregar botón para eliminar una reunión (UI)           |                   | 3           |             |
 | Agregar botón para editar una reunión (UI)             |                   | 4           |             |
-| Agregar botón para eliminar una tarea (UI)             |                   | 5           |             |
+| Agregar botón para eliminar una tarea (UI)             | Realizado         | 5           | Monsalvo    |
 | Agregar un usuario desde la UI                         | En proceso        | 4           | Zacarías    |
 | Hacer una DEMO de las User Stories hechas hasta el momento       |                   | 3           | Monsalvo    |
