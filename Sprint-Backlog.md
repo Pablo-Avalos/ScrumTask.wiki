@@ -123,7 +123,7 @@ Tareas para hacer:
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
 | Agregar botón para crear Release  desde la UI          | Realizado         | 5           |  Portillo   |
-| Agregar botón para eliminar Proyecto desde la UI       | En proceso                | 5           |             |
+| Agregar botón para eliminar Proyecto desde la UI       | Realizado         | 5           |  Zacarías   |
 | Agregar botón para crear un Sprint   (UI)              | Realizado         | 3           |  Portillo   |
 | Agregar botón para eliminar una reunión (UI)           |                   | 3           |             |
 | Agregar botón para editar una reunión (UI)             |                   | 4           |             |
