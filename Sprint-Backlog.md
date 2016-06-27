@@ -122,14 +122,17 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Agregar botón para crear Release  desde la UI          | Realizado         | 5           | Portillo    |                | Agregar botón para eliminar Proyecto desde la UI       | Realizado         | 5           | Zacarías    |
+| Agregar botón para crear Release  desde la UI          | Realizado         | 5           | Portillo    |                 
+| Agregar botón para eliminar Proyecto desde la UI       | Realizado         | 5           | Zacarías    |
 | Agregar botón para crear un Sprint   (UI)              | Realizado         | 3           | Portillo    |
-| Implementación back-end para una reunión               | Realizado         | 5           | Avalos      |                | Implementación front-end para una reunión              | No realizado      | 5           | Avalos      |
+| Implementación back-end para una reunión               | Realizado         | 5           | Avalos      |                
+| Implementación front-end para una reunión              | No realizado      | 5           | Avalos      |
 | Agregar botón para eliminar una reunión (UI)           | No realizado      | 3           |             |
 | Agregar botón para editar una reunión (UI)             | No realizado      | 4           |             |
 | Agregar botón para eliminar una tarea (UI)             | Realizado         | 5           | Monsalvo    |
 | Agregar un usuario desde la UI                         | Realizado         | 4           | Zacarías    |
 | Hacer una DEMO de las User Stories hechas hasta el momento |     Realizado | 3           | Monsalvo    |
+
 
 
 
