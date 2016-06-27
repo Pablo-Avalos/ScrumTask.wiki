@@ -130,3 +130,11 @@ Tareas para hacer:
 | Agregar botón para eliminar una tarea (UI)             | Realizado         | 5           | Monsalvo    |
 | Agregar un usuario desde la UI                         | Realizado         | 4           | Zacarías    |
 | Hacer una DEMO de las User Stories hechas hasta el momento       |                   | 3           | Monsalvo    |
+
+
+
+Puntos realizados en la iteración: 
+
+**Problemas surgidos:**
+
+1. Se tuvo que modificar el modelo. Se necesitaban funcionalidades extra en la UI (está asociado al crear release y crear sprint)  
