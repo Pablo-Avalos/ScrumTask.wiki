@@ -133,6 +133,8 @@ Tareas para hacer:
 
 
 
+## **Retrospectiva**
+
 Puntos realizados en la iteración: 
 
 **Problemas surgidos:**
