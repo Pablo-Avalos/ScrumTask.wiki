@@ -3,6 +3,7 @@
 * [Iteración 2](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-2)
 * [Iteración 3](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-3)
 * [Iteración 4](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-4)
+* [Iteración 5](https://github.com/Pablo-Avalos/ScrumTask/wiki/Sprint-Backlog#iteraci%C3%B3n-5)
 
 # **Iteración 0**
 
@@ -145,3 +146,21 @@ Puntos realizados en la iteración: 30
 1. Se tuvo que modificar el modelo. Se necesitaban funcionalidades extra en la UI (está asociado al crear release y crear sprint) 
 
 2. Hubo problemas con el uso de jqGrid 
+
+
+# **Iteración 5**
+
+###**Planning**
+
+Tareas para hacer:
+
+
+| Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
+| ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
+| Implementación front-end para una reunión              |                   |             |             |                 
+| Agregar botón para eliminar una reunión (UI)           |                   |             |             |
+| Agregar botón para editar una reunión (UI)             |                   |             |             |
+| Agregar botón para Crear Proyecto (UI)                 | En proceso        |             | Garcia      |                
+| Manejar el estado de la tarea                          |                   |             |             |
+| Manejar tipos de usuario                               |                   |             |             |
+| Manejar las fechas de los sprints                      |                   |             |             |
