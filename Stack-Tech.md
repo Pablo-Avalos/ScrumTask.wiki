@@ -4,26 +4,19 @@
 
 **Lenguaje**
 
-* Scala
-
-* Versión: 2.10.6
+* Scala (Versión: 2.10.6)
 
 
 
 **Framework**
 
-* Play 
-
-* Versión: 2.2.6
+* Play (Versión: 2.2.6)
 
 
 
 **IDE**
 
 * Eclipse
-* ScalaIDE 4.4.1
-
-
 
 
 **BDD**
