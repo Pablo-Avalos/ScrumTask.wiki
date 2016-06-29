@@ -31,14 +31,6 @@
 * Cucumber
 
 
-
-**Base de datos**
-
-* mySQL server
-* mySQL workbench
-
-
-
 **Hosting**
 
 * GitHub
