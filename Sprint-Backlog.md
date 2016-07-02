@@ -157,10 +157,10 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Implementación front-end para una reunión              |                   |             |             | Avalos                
-| Agregar botón para eliminar una reunión (UI)           |                   |             |             | Avalos
-| Agregar botón para editar una reunión (UI)             |                   |             |             |
-| Agregar botón para Crear Proyecto (UI)                 | Realizado (Falta subirlo)       |             | Garcia      |                
+| Implementación front-end para una reunión              |                   |             |             |                
+| Agregar botón para eliminar una reunión (UI)           |                   |             | Avalos      |
+| Agregar botón para editar una reunión (UI)             |                   |             | Avalos      |
+| Agregar botón para Crear Proyecto (UI)                 | Realizado (Falta subirlo)       | Garcia      |                
 | Crear un proyecto (UI)                                 | En proceso        |             | Garcia 
 | Manejar el estado de la tarea                          |                   |             |             |
 | Manejar tipos de usuario                               |                   |             |             |
