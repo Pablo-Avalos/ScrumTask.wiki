@@ -160,7 +160,8 @@ Tareas para hacer:
 | Implementación front-end para una reunión              |                   |             |             |                 
 | Agregar botón para eliminar una reunión (UI)           |                   |             |             |
 | Agregar botón para editar una reunión (UI)             |                   |             |             |
-| Agregar botón para Crear Proyecto (UI)                 | En proceso        |             | Garcia      |                
+| Agregar botón para Crear Proyecto (UI)                 | Realizado (Falta subirlo)       |             | Garcia      |                
+| Crear un proyecto (UI)                                 |                   |             | Garcia 
 | Manejar el estado de la tarea                          |                   |             |             |
 | Manejar tipos de usuario                               |                   |             |             |
 | Manejar las fechas de los sprints                      |                   |             |             |
