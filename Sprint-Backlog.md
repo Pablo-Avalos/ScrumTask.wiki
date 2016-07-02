@@ -161,7 +161,7 @@ Tareas para hacer:
 | Agregar botón para eliminar una reunión (UI)           |                   |             | Avalos      |
 | Agregar botón para editar una reunión (UI)             |                   |             | Avalos      |
 | Agregar botón para Crear Proyecto (UI)                 | Realizado (Falta subirlo)       | Garcia      |                
-| Crear un proyecto (UI)                                 | En proceso        |             | Garcia 
+| Crear un proyecto (UI)                                 | En proceso        |             | Garcia      |
 | Manejar el estado de la tarea                          |                   |             |             |
 | Manejar tipos de usuario                               |                   |             |             |
 | Manejar las fechas de los sprints                      |                   |             |             |
