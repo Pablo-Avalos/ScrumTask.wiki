@@ -162,6 +162,6 @@ Tareas para hacer:
 | Agregar botón para editar una reunión (UI)             |                   |             | Avalos      |
 | Agregar botón para Crear Proyecto (UI)                 |                   |             | Garcia      |                
 | Crear un proyecto (UI)                                 |                   |             | Garcia      |
-| Manejar el estado de la tarea                          |                   |             |             |
+| Manejar el estado de la tarea                          |                   |             | Monsalvo    |
 | Manejar tipos de usuario                               |                   |             |             |
 | Manejar las fechas de los sprints                      |                   |             |             |
