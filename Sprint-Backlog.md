@@ -163,5 +163,5 @@ Tareas para hacer:
 | Agregar botón para Crear Proyecto (UI)                 |                   |             | Garcia      |                
 | Crear un proyecto (UI)                                 |                   |             | Garcia      |
 | Manejar el estado de la tarea                          |                   |             | Monsalvo    |
-| Manejar tipos de usuario                               |                   |             |             |
+| Manejar tipos de usuario                               | Realizado         |             | Zacarías    |
 | Manejar las fechas de los sprints                      |                   |             |             |
