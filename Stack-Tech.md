@@ -28,7 +28,10 @@
 
 * GitHub
 
+**UI**
 
+* jQuery
+* Json
 
 **Sistemas operativos**
 
