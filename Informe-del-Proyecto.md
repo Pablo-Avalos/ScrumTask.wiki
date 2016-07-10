@@ -1,4 +1,4 @@
-### **Informe ScrumTask**
+### Informe ScrumTask
 
 En este informe se documentará lo siguiente:
 
@@ -35,6 +35,7 @@ Esta fue la primera iteración en la cual se realizó una “planning”, en ell
 * Crear un release
 * **Plantear dos casos de uso**
 
+_**Estadísticas**_
 
 * Los puntos realizados en esta iteración fueron 16 / 24 (15 sobre 24 posibles)
 * La cantidad de commits fueron aproximadamente 5
@@ -64,6 +65,8 @@ En esta iteración se terminó un diseño básico de la interfaz gráfica. Lo qu
 * Poner el Estado de una tarea
 * **Diseño de la UI**
 
+_**Estadísticas**_
+
 * Los puntos realizados en esta iteración fueron 22 / 31 (22 sobre 31 posibles)
 * La cantidad de commits fueron aproximadamente 9
 * La cantidad de user stories realizadas en esta iteración   7 /  11
@@ -89,6 +92,8 @@ Lo que se planteó hacer en esta iteración fue:
 * **Eliminar un usuario desde la UI**
 * Agregar un usuario desde la UI
 
+_**Estadísticas**_
+
 * Los puntos realizados en esta iteración fueron  27 / 54 (27 sobre 54 posibles)
 * La cantidad de commits fueron aproximadamente 14
 * La cantidad de user stories realizadas en esta iteración  5 / 10 
@@ -111,6 +116,8 @@ Lo que se planteó hacer en esta iteración fue:
 * **Agregar botón para eliminar una tarea (UI)**
 * **Agregar un usuario desde la UI**
 * **Hacer una DEMO de las User Stories hechas hasta el momento**
+
+_**Estadísticas**_
 
 * Los puntos realizados en esta iteración fueron 30 / 42 ( 30 sobre 42  posibles)
 * La cantidad de commits fueron aproximadamente 8
@@ -136,6 +143,7 @@ Lo que se planteó hacer en esta iteración fue:
 * **Manejar tipos de usuario**
 * **Manejar las fechas de los sprints**
 
+_**Estadísticas**_
 
 1. Los puntos realizados en esta iteración fueron 51 / 51 ( 51 sobre 51  posibles)
 2. La cantidad de commits fueron aproximadamente 53
