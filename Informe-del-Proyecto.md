@@ -141,4 +141,4 @@ Lo que se planteó hacer en esta iteración fue:
 2. La cantidad de commits fueron aproximadamente 53
 3. La cantidad de user stories realizadas en esta iteración 9/9
 
-Test cases corridos: 10 de .features y steps definition
+Test cases corridos: 5 de .features y steps definition
