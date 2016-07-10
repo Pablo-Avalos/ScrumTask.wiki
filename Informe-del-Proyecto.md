@@ -132,8 +132,8 @@ Lo que se planteó hacer en esta iteración fue:
 * **Manejar las fechas de los sprints**
 
 
-Los puntos realizados en esta iteración fueron 51 / 51 ( 51 sobre 51  posibles)
-La cantidad de commits fueron aproximadamente 53
-La cantidad de user stories realizadas en esta iteración 9/9
+1. Los puntos realizados en esta iteración fueron 51 / 51 ( 51 sobre 51  posibles)
+2. La cantidad de commits fueron aproximadamente 53
+3. La cantidad de user stories realizadas en esta iteración 9/9
 
 Test cases corridos: 10 de .features y steps definition
