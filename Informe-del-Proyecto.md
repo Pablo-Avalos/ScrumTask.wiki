@@ -33,15 +33,15 @@ Esta fue la primera iteración en la cual se realizó una “planning”, en ell
 * Asociar la nueva tarea con el tablero
 * Agregar un nuevo integrante al proyecto
 * Crear un release
-**Plantear dos casos de uso**
+* **Plantear dos casos de uso**
 
 
-* Los puntos realizados en esta iteración fueron 16 / 24 (15 sobre 24 posibles)
-* La cantidad de commits fueron aproximadamente 5
-* La cantidad de user stories realizadas en esta iteración  7 / 11 
+- Los puntos realizados en esta iteración fueron 16 / 24 (15 sobre 24 posibles)
+- La cantidad de commits fueron aproximadamente 5
+- La cantidad de user stories realizadas en esta iteración  7 / 11 
 
 
-Los problemas que tuvimos en esta iteración fueron: 
+_Los problemas que tuvimos en esta iteración fueron: _
 
 Problemas para instalar el ambiente de desarrollo
 Problemas con git, no podíamos pushear nada al repositorio
