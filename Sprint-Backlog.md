@@ -157,13 +157,12 @@ Tareas para hacer:
 
 | Tarea                                                  | Estado            | Estimación (Story Points) | Responsable |
 | ------------------------------------------------------ |:-----------------:|:-----------:|:-----------:|
-| Agregar botón para crear una reunión (UI)              | Realizado         |             | Avalos      |               
-| Agregar botón para eliminar una reunión (UI)           | Realizado         |             | Avalos      |
-| Agregar botón para editar una reunión (UI)             | Realizado         |             | Avalos      |
-| Agregar botón para ver una reunión (UI)                | Realizado         |             | Avalos      |
-| Agregar botón para Crear Proyecto (UI)                 | Realizado         |             | Garcia      |                
-| Crear un proyecto (UI)                                 | Realizado         |             | Garcia      |
-| Manejar el estado de la tarea                          | En Proceso        |             | Monsalvo/Portillo    |
-| Manejar tipos de usuario                               | Realizado         |             | Zacarías    |
-| Manejar las fechas de los sprints                      | Realizado         |             | Portillo    |
-Po
+| Agregar botón para crear una reunión (UI)              | Realizado         | 5           | Avalos      |               
+| Agregar botón para eliminar una reunión (UI)           | Realizado         | 5           | Avalos      |
+| Agregar botón para editar una reunión (UI)             | Realizado         | 8           | Avalos      |
+| Agregar botón para ver una reunión (UI)                | Realizado         | 5           | Avalos      |
+| Agregar botón para Crear Proyecto (UI)                 | Realizado         | 5           | Garcia      |                
+| Crear un proyecto (UI)                                 | Realizado         | 5           | Garcia      |
+| Manejar el estado de la tarea                          | Realizado         | 5           | Monsalvo/Portillo    |
+| Manejar tipos de usuario                               | Realizado         | 5           | Zacarías    |
+| Manejar las fechas de los sprints                      | Realizado         | 8           | Portillo    |
