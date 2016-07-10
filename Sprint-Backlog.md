@@ -166,3 +166,5 @@ Tareas para hacer:
 | Manejar el estado de la tarea                          | Realizado         | 5           | Monsalvo/Portillo    |
 | Manejar tipos de usuario                               | Realizado         | 5           | Zacarías    |
 | Manejar las fechas de los sprints                      | Realizado         | 8           | Portillo    |
+
+Puntos realizados en la iteración: 51
