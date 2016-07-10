@@ -118,17 +118,18 @@ Se tuvo que modificar el modelo. Se necesitaban funcionalidades extra en la UI (
 Hubo problemas con el uso de jqGrid
 
 ### Iteración 5
+
 Lo que se planteó hacer en esta iteración fue:
 
-Agregar botón para crear una reunión (UI)
-Agregar botón para eliminar una reunión (UI)
-Agregar botón para editar una reunión (UI)
-Agregar botón para ver una reunión (UI)
-Agregar botón para Crear Proyecto (UI)
-Crear un proyecto (UI)
-Manejar el estado de la tarea
-Manejar tipos de usuario
-Manejar las fechas de los sprints
+* **Agregar botón para crear una reunión (UI)**
+* **Agregar botón para eliminar una reunión (UI)**
+* **Agregar botón para editar una reunión (UI)**
+* **Agregar botón para ver una reunión (UI)**
+* **Agregar botón para Crear Proyecto (UI)**
+* **Crear un proyecto (UI)**
+* **Manejar el estado de la tarea**
+* **Manejar tipos de usuario**
+* **Manejar las fechas de los sprints**
 
 
 Los puntos realizados en esta iteración fueron 51 / 51 ( 51 sobre 51  posibles)
